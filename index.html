@@ -1,226 +1,168 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
-    <meta charset="UTF-8">
-
-    <!-- Permite que o site se adapte a celulares -->
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Save the Date | David & Luísa</title>
-
-    <!-- Importação do arquivo de estilos -->
-    <link rel="stylesheet" href="src/css/estilo.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Save the Date | David & Luísa</title>
+  <link rel="stylesheet" href="src/css/estilo.css">
 </head>
+
 <body>
+  <!-- Cabeçalho e menu de navegação -->
+  <header class="cabecalho">
+    <a href="#inicio" class="logo">D & L</a>
+    <nav>
+      <a href="#historia">Nossa história</a>
+      <a href="#fotos">Fotos</a>
+      <a href="#casamento">O casamento</a>
+      <a href="#presenca">Confirmar presença</a>
+    </nav>
+  </header>
 
-    <!-- Cabeçalho e menu de navegação -->
-    <header class="cabecalho">
-        <a href="#inicio" class="logo">D & L</a>
+  <!-- Seção inicial -->
+  <section class="inicio" id="inicio">
+    <div class="inicio-conteudo">
+      <p class="subtitulo">SAVE THE DATE</p>
+      <h1>David <span>&</span> Luísa</h1>
+      <p class="data">18 . 12 . 2026</p>
+      <p class="frase">
+        Dois corações, uma história e um amor para toda a vida.
+      </p>
+      <a href="#casamento" class="botao">Conheça os detalhes</a>
+    </div>
+  </section>
 
-        <nav>
-            <a href="#historia">Nossa história</a>
-            <a href="#fotos">Fotos</a>
-            <a href="#casamento">O casamento</a>
-            <a href="#presenca">Confirmar presença</a>
-        </nav>
-    </header>
+  <!-- História -->
+  <section class="historia" id="historia">
+    <p class="subtitulo">NOSSA HISTÓRIA</p>
+    <h2>O amor nos trouxe até aqui</h2>
+    <p class="texto-historia">
+      Existem encontros que mudam nossas vidas para sempre. O nosso foi assim:
+      uma história construída com amor, companheirismo, sonhos e a vontade
+      de caminhar juntos.
+      <br><br>
+      Agora, estamos prestes a começar um novo capítulo. E queremos
+      compartilhar esse momento tão especial com as pessoas que fazem parte
+      da nossa história.
+    </p>
+    <p class="assinatura">Com amor, David & Luísa</p>
+  </section>
 
-    <!-- Seção inicial com os nomes dos noivos -->
-    <section class="inicio" id="inicio">
-        <div class="inicio-conteudo">
-            <p class="subtitulo">SAVE THE DATE</p>
+  <!-- Galeria -->
+  <section class="fotos" id="fotos">
+    <p class="subtitulo">NOSSOS MOMENTOS</p>
+    <h2>Uma história em fotografias</h2>
+    <div class="galeria">
+      <figure><img src="src/img/david-luisa01.webp" alt="Casal em um momento especial"></figure>
+      <figure><img src="src/img/david-luisa02.jpg" alt="Momento de celebração de um casamento"></figure>
+      <figure><img src="src/img/david-luisa03.jpg" alt="Casal celebrando o amor"></figure>
+      <figure><img src="src/img/david-luisa04.jpeg" alt="Detalhes de uma cerimônia de casamento"></figure>
+    </div>
+  </section>
 
-            <h1>David <span>&</span> Luísa</h1>
+  <!-- Informações sobre o casamento -->
+  <section class="casamento" id="casamento">
+    <p class="subtitulo">NOSSO GRANDE DIA</p>
+    <h2>O início de uma nova história</h2>
+    <p class="data-casamento">18 de dezembro de 2026</p>
 
-            <p class="data">19 . 12 . 2026</p>
+    <!-- BLOCO 1: CARTÓRIO -->
+    <p class="subtitulo" style="margin-top: 40px;">CERIMÔNIA CIVIL • CARTÓRIO</p>
+    <div class="detalhes">
+      <div class="detalhe">
+        <span>DATA</span>
+        <h3>18/12/2026</h3>
+        <p>Sexta-Feira</p>
+      </div>
+      <div class="detalhe">
+        <span>HORÁRIO</span>
+        <h3>15 horas</h3>
+        <p>Quem for chegar no Cartório até 14:30</p>
+      </div>
+      <div class="detalhe">
+        <span>LOCAL</span>
+        <h3>Rua Independência, 163 - Centro, Embu-Guaçu - SP</h3>
+        <p>CEP 06900-140</p>
+      </div>
+    </div>
 
-            <p class="frase">
-                Dois corações, uma história e um amor para toda a vida.
-            </p>
+    <!-- BLOCO 2: CHÁCARA -->
+    <p class="subtitulo" style="margin-top: 50px;">RECEPÇÃO • CHÁCARA • COMEMORAÇÃO</p>
+    <div class="detalhes">
+      <div class="detalhe">
+        <span>DATA</span>
+        <h3>19/12/2026</h3>
+        <p>Sábado</p>
+      </div>
+      <div class="detalhe">
+        <span>HORÁRIO</span>
+        <h3>9hrs às 19hrs</h3>
+        <p>Chegar na Chácara até 13 Hora</p>
+      </div>
+      <div class="detalhe">
+        <span>LOCAL</span>
+        <h3>Chácara Comemore e Viva Embu-Guaçu</h3>
+        <p>R. Particular, 01 - Recanto Vamboria, Embu-Guaçu - SP, 06900-000</p>
+      </div>
+    </div>
 
-            <a href="#casamento" class="botao">Conheça os detalhes</a>
-        </div>
-    </section>
+    <p class="mensagem-final">
+      "O amor é paciente, o amor é bondoso." <br>
+      <span>1 Coríntios 13:4</span>
+    </p>
+  </section>
 
-    <!-- Mensagem sobre a história dos noivos -->
-    <section class="historia" id="historia">
-        <p class="subtitulo">NOSSA HISTÓRIA</p>
+  <!-- Formulário de confirmação de presença -->
+  <section class="presenca" id="presenca">
+    <p class="subtitulo">VOCÊ FAZ PARTE DA NOSSA HISTÓRIA</p>
+    <h2>Confirme sua presença</h2>
+    <p>
+      Será uma alegria compartilhar esse dia com você! Preencha os dados
+      abaixo para confirmar sua presença.
+    </p>
+    <form id="form-presenca" autocomplete="off">
+      <label for="nome">Nome completo</label>
+      <input type="text" id="nome" placeholder="Digite seu nome" required>
 
-        <h2>O amor nos trouxe até aqui</h2>
+      <label for="telefone">Telefone</label>
+      <input type="tel" id="telefone" placeholder="(11) 99999-9999" required>
 
-        <p class="texto-historia">
-            Existem encontros que mudam nossas vidas para sempre.
-            O nosso foi assim: uma história construída com amor,
-            companheirismo, sonhos e a vontade de caminhar juntos.
+      <label for="confirmacao">Você estará presente?</label>
+      <select id="confirmacao" name="presenca" required>
+        <option value="">Selecione uma opção</option>
+        <option value="Sim">Sim, estarei presente!</option>
+        <option value="Não">Infelizmente não poderei ir</option>
+      </select>
 
-            <br><br>
+      <button type="submit" id="btn-enviar" class="botao">
+        Confirmar presença
+      </button>
+    </form>
 
-            Agora, estamos prestes a começar um novo capítulo.
-            E queremos compartilhar esse momento tão especial
-            com as pessoas que fazem parte da nossa história.
-        </p>
+    <p id="mensagem-form" style="margin-top: 15px; font-weight: bold;"></p>
+  </section>
 
-        <p class="assinatura">Com amor, David & Luísa</p>
-    </section>
+  <!-- Área de administração -->
+  <section class="administracao">
+    <h2>Lista de convidados</h2>
+    <p>Área para consultar os registros feitos.</p>
+    <button id="mostrar-lista" type="button" class="botao botao-secundario">
+      Mostrar convidados
+    </button>
+    <div id="lista-convidados" class="lista-convidados"></div>
+  </section>
 
-    <!-- Galeria de fotos dos noivos -->
-    <section class="fotos" id="fotos">
-        <p class="subtitulo">NOSSOS MOMENTOS</p>
+  <!-- Rodapé -->
+  <footer>
+    <p>Com amor, David & Luísa</p>
+    <p>18.12.2026</p>
+  </footer>
 
-        <h2>Uma história em fotografias</h2>
-
-        <div class="galeria">
-
-            <!--
-                Para trocar uma foto, substitua o endereço do atributo src.
-                Para adicionar outra foto, copie um bloco inteiro de figure.
-            -->
-
-            <figure>
-                <img
-                    src="src/img/david-luisa01.webp"
-                    alt="Casal em um momento especial"
-                >
-            </figure>
-
-            <figure>
-                <img
-                    src="src/img/david-luisa02.jpg"
-                    alt="Momento de celebração de um casamento"
-                >
-            </figure>
-
-            <figure>
-                <img
-                    src="src/img/david-luisa03.jpg"
-                    alt="Casal celebrando o amor"
-                >
-            </figure>
-
-            <figure>
-                <img
-                    src="src/img/david-luisa04.jpeg"
-                    alt="Detalhes de uma cerimônia de casamento"
-                >
-            </figure>
-
-        </div>
-    </section>
-
-    <!-- Informações sobre o casamento -->
-    <section class="casamento" id="casamento">
-        <p class="subtitulo">NOSSO GRANDE DIA</p>
-
-        <h2>O início de uma nova história</h2>
-
-        <p class="data-casamento">19 de dezembro de 2026</p>
-
-        <div class="detalhes">
-
-            <div class="detalhe">
-                <span>DATA</span>
-                <h3>19/12/2026</h3>
-                <p>Sábado</p>
-            </div>
-
-            <div class="detalhe">
-                <span>HORÁRIO</span>
-                <h3>A definir</h3>
-                <p>Em breve mais informações</p>
-            </div>
-
-            <div class="detalhe">
-                <span>LOCAL</span>
-                <h3>A definir</h3>
-                <p>Em breve divulgaremos o endereço</p>
-            </div>
-
-        </div>
-
-        <p class="mensagem-final">
-            "O amor é paciente, o amor é bondoso."
-            <br>
-            <span>1 Coríntios 13:4</span>
-        </p>
-    </section>
-
-    <!-- Formulário de confirmação de presença -->
-    <section class="presenca" id="presenca">
-        <p class="subtitulo">VOCÊ FAZ PARTE DA NOSSA HISTÓRIA</p>
-
-        <h2>Confirme sua presença</h2>
-
-        <p>
-            Será uma alegria compartilhar esse dia com você!
-            Preencha os dados abaixo para confirmar sua presença.
-        </p>
-
-        <form id="form-presenca" autocomplete="off">
-
-            <!-- Campo para o nome do convidado -->
-            <label for="nome">Nome completo</label>
-            <input
-                type="text"
-                id="nome"
-                placeholder="Digite seu nome"
-                required
-            >
-
-            <!-- Campo para o telefone do convidado -->
-            <label for="telefone">Telefone</label>
-            <input
-                type="tel"
-                id="telefone"
-                placeholder="(11) 99999-9999"
-                required
-            >
-
-            <!-- Confirmação de presença -->
-            <label for="confirmacao">Você estará presente?</label>
-            <select id="confirmacao" name="presenca" required>
-                <option value="">Selecione uma opção</option>
-                <option value="Sim">Sim, estarei presente!</option>
-                <option value="Não">Infelizmente não poderei ir</option>
-            </select>
-
-            <!-- Botão para enviar o formulário -->
-            <button type="submit" class="botao">
-                Confirmar presença
-            </button>
-
-        </form>
-
-        <!-- Mensagem exibida após o envio -->
-        <p id="mensagem-form"></p>
-    </section>
-
-    <!-- Área de administração da lista de convidados -->
-    <section class="administracao">
-        <h2>Lista de convidados</h2>
-
-        <p>
-            Área para consultar os registros feitos neste navegador.
-        </p>
-
-        <button id="mostrar-lista" class="botao botao-secundario">
-            Mostrar convidados
-        </button>
-
-        <!-- Local onde os convidados serão exibidos -->
-        <div id="lista-convidados" class="lista-convidados"></div>
-    </section>
-
-    <!-- Rodapé -->
-    <footer>
-        <p>Com amor, David & Luísa</p>
-        <p>19.12.2026</p>
-    </footer>
-
-<!-- Biblioteca do Supabase -->
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-
-<!-- JavaScript do site -->
-<script src="./src/js/script.js"></script>
-
+  <!-- Biblioteca do Supabase -->
+  <script src="https://jsdelivr.net"></script>
+  <!-- Arquivo JavaScript separado -->
+  <script src="src/js/script.js"></script>
 </body>
+
 </html>
