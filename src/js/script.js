@@ -139,7 +139,7 @@ if (formulario && mensagemForm && botaoEnviar) {
       let mensagem;
 
       if (presenca === "Sim") {
-        mensagem = `Olá, David e Luísa! ❤️ Estou confirmando minha presença na comemoração do casamento de vocês no dia 19 de dezembro de 2026! Estou super feliz e preparando tudo para esse dia tão especial. Nos vemos lá! Com carinho, ${nome}.`;
+        mensagem = `Olá, David e Luísa! ❤️ Estou confirmando minha presença no casamento de vocês! Estarei muito feliz em compartilhar esse momento tão especial. Sei que no dia 18 de dezembro de 2026 será a cerimônia de casamento no cartório e, no dia 19 de dezembro de 2026, será a comemoração dessa união tão linda. Estou preparando tudo com carinho para celebrar com vocês! Nos vemos lá! ❤️, ${nome}.`;
       } else {
         mensagem = `Olá, David e Luísa! ❤️ Infelizmente não poderei comparecer à comemoração do casamento de vocês, mas agradeço imensamente o carinho e o convite. Desejo toda a felicidade do mundo para essa nova fase! Com carinho, ${nome}.`;
       }
